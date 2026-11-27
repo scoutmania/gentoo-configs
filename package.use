@@ -4,3 +4,6 @@ media-libs/libsdl2 -pipewire pulseaudio alsa
 sys-boot/os-prober mount
 media-video/mpv -pipewire pulseaudio
 sys-apps/xdg-desktop-portal -screencast
+net-irc/inspircd ssl
+sys-apps/flatpak -pipewire
+media-video/wireplumber -pipewire
