@@ -1,4 +1,2 @@
-*/* ~amd64
-sys-firmware/linux-firmware **
-mate-extra/mate-tweak ~amd64
-*/*::trinity-official ~amd64
+app-misc/ani-cli ~amd64
+x11-themes/kvantum ~amd64
